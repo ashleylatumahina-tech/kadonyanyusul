@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#fff8f1" />
+		<meta name="description" content="A little Christmas mailbox filled with love letters." />
+		<title>kadonya nyusul Ok</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="style.css" />
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<div class="snow-glow snow-glow-one" aria-hidden="true"></div>
+		<div class="snow-glow snow-glow-two" aria-hidden="true"></div>
+
+		<header class="site-header">
+			<a class="brand" href="#primary" aria-label="Chew's Christmas mailbox home">
+				<span>Buat kw
+
+                </span>
+			</a>
+			<nav class="main-nav" aria-label="Letters">
+				<button class="nav-link is-active" type="button" data-page="primary">Primary letter</button>
+				<button class="nav-link" type="button" data-page="secondary">Secondary letters</button>
+			</nav>
+		</header>
+
+		<main>
+			<section class="page-section primary-page is-visible" id="primary" aria-labelledby="primary-title">
+				<div class="eyebrow"> Jgn terharu yaggghghghhg</div>
+				<h1 id="primary-title">Ya <em>yaayayya</em></h1>
+				<p class="intro">merry christmas btw!</p>
+
+				<div class="prompt-card" id="prompt-card">
+					<span class="tiny-label">CHRISTMASMAILLLL</span>
+					<h2>BUKA <span aria-hidden="true">🥺</span></h2>
+					<p>THehehhe</p>
+					<div class="prompt-actions">
+						<button class="button button-primary" id="open-prompt" type="button">Open</button>
+						<button class="button button-soft" id="no-prompt" type="button">No</button>
+					</div>
+					<p class="whisper" id="whisper" aria-live="polite">Opeenenne</p>
+				</div>
+
+				<div class="primary-mail hidden" id="primary-mail">
+					<p class="tiny-label">Nih</p>
+					<h2>HERE</h2>
+					<p class="mail-instruction">Pencet ini ok :3</p>
+					<button class="envelope-button" id="open-primary-letter" type="button" aria-label="Open your primary letter">
+						<span class="envelope-paper" aria-hidden="true"><span></span></span>
+						<span class="envelope-flap" aria-hidden="true"></span>
+					</button>
+				</div>
+			</section>
+
+			<section class="page-section secondary-page" id="secondary" aria-labelledby="secondary-title" hidden>
+				<div class="eyebrow"> diluar itu ini sum letters yg ya lu baca aja sesuai kondisinya yah kalo q gaada :] </div>
+				<h1 id="secondary-title">yes open<em>Ok</em></h1>
+				<p class="intro">chooooose</p>
+				<div class="letter-grid" id="letter-grid" aria-label="Secondary letters"></div>
+			</section>
+		</main>
+
+		<footer class="site-footer"><span aria-hidden="true">❄</span> merry christmas chew, &lt;3 <span aria-hidden="true">❄</span></footer>
+
+		<div class="modal-backdrop" id="letter-modal" hidden>
+			<section class="letter-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-body">
+				<button class="modal-close" id="close-letter" type="button" aria-label="Close letter">×</button>
+				<div class="letter-topper" aria-hidden="true">
+					<img src="1122733382139281596.jpg" alt="" />
+				</div>
+				<p class="tiny-label">a simple note BTW 40 PARAGRAFNYA OMDO AOWKOAWKOWAK</p>
+				<h2 id="modal-title">For tiger</h2>
+				<div class="letter-scroll" tabindex="0">
+					<div id="modal-body"></div>
+					<div class="primary-reactions" id="primary-reactions" hidden>
+						<div class="reaction-slot">
+							<img src="1150529036053430803.jpg" alt="Snoopy dressed as a Christmas tree" />
+						</div>
+					</div>
+				</div>
+				<button class="button button-primary back-button" id="back-to-letters" type="button">back</button>
+			</section>
+		</div>
+	</body>
+</html>
